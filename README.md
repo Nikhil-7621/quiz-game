@@ -1,10 +1,20 @@
-JavaScript Quiz Game
+**JavaScript Quiz Game**
+
 A simple browser-based quiz game using JavaScript.
 
-Features
+
+
+**Features**
+
 Arrays
+
 Functions
+
 For Loop
+
 Prompt Input
+
 Alert Output
-Score Tracking
+
+Score Tracking**
+
