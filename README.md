@@ -1,5 +1,5 @@
 **JavaScript Quiz Game**
-host link----mellifluous-fudge-efc338.netlify.app
+
 
 
 
